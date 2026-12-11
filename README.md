@@ -49,6 +49,10 @@ results, and the method we use.
 - [cslib-frontier](https://github.com/cslib-community/complexitylib): the large public Lean
   library for complexity theory. Where they already have something, we use it instead of rebuilding.
 
+## License
+
+Texts: CC BY 4.0 (`LICENSE-docs.md`). Code: Apache-2.0 (`LICENSE`).
+
 ---
 
 **Kurz auf Deutsch:** Dieses Projekt hat P ≠ NP nicht gelöst. Hier stehen offene Fragen,
