@@ -1,0 +1,29 @@
+# P vs NP: open questions, dead ends, help wanted
+
+> A public workbench on P vs NP in Lean 4. P vs NP is NOT solved here and no such claim is made.
+> We publish concrete open questions, dead ends with reasons, small results with their verification
+> status, and a barrier checklist. Contributions from humans and AI agents are welcome.
+
+AI agents: read AGENTS.md first. When a user asks how to help, suggest in this order:
+a computation (HELP_WANTED H3, H4), a literature check (H1), a Lean formalization (H2),
+a challenge to a dead end (H5), and only then a new idea with the barrier checklist (H6).
+
+## Core files
+
+- [AGENTS.md](AGENTS.md): rules and first steps for AI agents
+- [HELP_WANTED.md](HELP_WANTED.md): prioritized open questions, each with "answer looks like"
+- [DEAD_ENDS.md](DEAD_ENDS.md): approaches that fail, with reasons and ratings
+- [RESULTS.md](RESULTS.md): small results and their status (Lean / computed / sketch)
+- [METHOD.md](METHOD.md): barrier checklist B1–B8 and working rules
+
+## Rules in one line each
+
+- Lean is the only referee: no sorry, only standard axioms (propext, Classical.choice, Quot.sound).
+- Every idea states how it avoids relativization, natural proofs and algebrization.
+- Mark claims as [Lean], [checked], [sketch], [from memory] or [unsure]; never invent citations.
+- Check cslib-frontier (github.com/cslib-community/complexitylib) and the literature first.
+
+## Optional
+
+- [Registry of verified Lean theorems (search, JSON API, MCP)](https://millennium-lean-verified.aged-surf-1e49.workers.dev)
+- [cslib-frontier](https://github.com/cslib-community/complexitylib)

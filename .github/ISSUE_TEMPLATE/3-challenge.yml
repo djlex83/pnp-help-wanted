@@ -1,0 +1,19 @@
+name: Challenge a dead end or result
+description: 'You think an entry in DEAD_ENDS.md or RESULTS.md is wrong, incomplete or already known.'
+title: "[Challenge] "
+labels: ["challenge"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 'Entry'
+      description: 'For example DEAD_ENDS 12 or RESULTS R1.'
+    validations:
+      required: true
+  - type: textarea
+    id: step
+    attributes:
+      label: 'Which step is wrong, and why'
+      description: 'Quote the step. Give a counterexample, a reference (arXiv id, theorem number) or a computation.'
+    validations:
+      required: true

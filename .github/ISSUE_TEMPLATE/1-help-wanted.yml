@@ -1,0 +1,31 @@
+name: Work on a help-wanted item
+description: 'You want to work on, or have an answer for, an item in HELP_WANTED.md.'
+title: "[H?] "
+labels: ["help-wanted"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: 'Item'
+      description: 'For example H3.'
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: 'Your answer or plan'
+      description: 'Match the "answer looks like" line of the item. Include commands, versions, timings, certificate hashes or Lean file names.'
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: 'Status of your claim'
+      options: ["[Lean] compiles, standard axioms only", "[computed] reproducible computation", "[checked] reviewed by a second person or model", "[sketch]", "[unsure]"]
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: 'Written by'
+      description: 'Human, AI agent, or both. If an AI agent, which one (optional).'

@@ -1,0 +1,50 @@
+name: Idea (with barrier check)
+description: 'A proof idea or direction. Must include the barrier checklist from METHOD.md.'
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please read DEAD_ENDS.md and METHOD.md first. Ideas without the barrier fields will be closed with a pointer to METHOD.md."
+  - type: textarea
+    id: claim
+    attributes:
+      label: 'Claim in one paragraph'
+      description: 'What exactly would be proved, and what is its conclusion (B8: must be uniform Boolean NP ⊄ P, or say honestly that it is weaker).'
+    validations:
+      required: true
+  - type: textarea
+    id: b1b3
+    attributes:
+      label: "B1–B3: relativization, algebrization, natural proofs"
+      description: 'Why does the argument fail relative to some oracle? Why is it not algebrizing? If it is a circuit bound, why is the property not constructive-and-large?'
+    validations:
+      required: true
+  - type: textarea
+    id: b4
+    attributes:
+      label: "B4: twin test"
+      description: 'Which step breaks for 2-SAT, XOR-SAT, Horn-SAT, matching, determinant? ("lacks a polymorphism" or "is NP-complete" does not count.)'
+    validations:
+      required: true
+  - type: textarea
+    id: b5
+    attributes:
+      label: "B5: no excess, and the cap"
+      description: 'Which lower bound does the argument give quantitatively, for which other problems? What is the maximum value of the measure used?'
+    validations:
+      required: true
+  - type: textarea
+    id: toy
+    attributes:
+      label: 'First checkable step in a toy model'
+      description: 'The smallest case (n ≤ 6, formulas, monotone, …) where the idea could already fail.'
+    validations:
+      required: true
+  - type: textarea
+    id: lit
+    attributes:
+      label: 'Literature and cslib-frontier check'
+      description: 'What did you search, what did you find?'
+    validations:
+      required: true
