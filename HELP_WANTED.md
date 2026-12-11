@@ -23,14 +23,18 @@ small extension of Laplante–Lee–Szegedy / Høyer–Lee–Špalek.
 **Answer looks like.** "Theorem X in [paper, arXiv id] states …" or "No, and here is why it
 follows trivially from …".
 
-## H2 · Formalize the XOR-formula bound in Lean (Lean, ~300–600 lines)
+## H2 · Spectral-adversary version of the XOR-formula bound in Lean (Lean, medium)
 
-**Wanted.** A Lean 4 proof of R1, ideally as an extension of the existing induction proof
-`generalAdversary_sq_le_leafSize` in cslib-frontier (`SpectralAdversaryFormula.lean`), with a
-formula type that counts XOR gates. The new case is f = g ⊕ h (see the sketch in `RESULTS.md`).
+**Done [Lean].** The Khrapchenko version ((k+1)·L ≥ Khr(f), parity needs n²/(k+1) leaves) is
+proved in our working repository (`RESULTS.md`, R1).
+
+**Wanted.** The stronger ADV±(f)² ≤ (k+1)·L in Lean, e.g. by extending the induction proof
+`generalAdversary_sq_le_leafSize` in cslib-frontier (`SpectralAdversaryFormula.lean`) with a
+formula type that counts XOR gates; the new case f = g ⊕ h is sketched in `RESULTS.md`. Also
+welcome: tightness for general k as a Lean statement.
 
 **Answer looks like.** A file that compiles against current Mathlib, no `sorry`, `#print axioms`
-shows only standard axioms. A PR to cslib-frontier is the best home for it.
+shows only standard axioms.
 
 ## H3 · Additivity of circuit size on disjoint variables, the last 9 cases (computation)
 

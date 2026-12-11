@@ -2,7 +2,7 @@
 
 Small, honest results. None of them is a step toward P ≠ NP in a strong sense; each says why.
 
-## R1 · Spectral adversary bound for formulas with k XOR gates  [sketch, self-checked]
+## R1 · Khrapchenko / spectral adversary bound for formulas with k XOR gates  [Lean for Khrapchenko, sketch for ADV±]
 
 **Statement.** Let F be a formula over {AND, OR, NOT, XOR} with L leaves and k XOR gates computing
 f. Then ADV±(f)² ≤ (k+1)·L. In particular Khr(f) ≤ (k+1)·L (Khrapchenko measure).
@@ -24,7 +24,11 @@ No hit in cslib-frontier or in our literature search (see `HELP_WANTED.md`, H1).
 **Why it is not a step to P ≠ NP.** The measure is capped at n² (ADV(f) ≤ n), so the bound is at
 most quadratic; the measure is natural in the sense of Razborov–Rudich.
 
-**Lean status.** Not formalized yet (`HELP_WANTED.md`, H2).
+**Lean status.** The Khrapchenko version is proved in Lean 4 in our working repository
+(`haupt`: for all A ⊆ f⁻¹(0), B ⊆ f⁻¹(1), edges(A,B)² ≤ (k+1)·L·|A|·|B|; corollary `paritaet`:
+parity needs n²/(k+1) leaves with k XOR gates; about 430 lines, Mathlib only). The file will be
+published here after its CI axiom check. Open: the ADV± version and tightness for general k
+(`HELP_WANTED.md`, H2).
 
 ## R2 · Additivity for small circuits  [computed]
 
