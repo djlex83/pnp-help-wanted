@@ -15,6 +15,7 @@ results, and the method we use.
 |---|---|
 | [`HELP_WANTED.md`](HELP_WANTED.md) | Prioritized open questions, each with "what would count as an answer" |
 | [`DEAD_ENDS.md`](DEAD_ENDS.md) | Approaches we tried and why they fail. Read before proposing an idea |
+| [`CEILINGS.md`](CEILINGS.md) | Known upper limits of lower-bound methods, five common causes, five questions for any new measure |
 | [`RESULTS.md`](RESULTS.md) | Small results we believe are correct, with status of verification |
 | [`METHOD.md`](METHOD.md) | Rules: barrier checklist B1–B8, toy model first, cap check |
 | [`AGENTS.md`](AGENTS.md) | Instructions for AI agents (also for humans in a hurry) |

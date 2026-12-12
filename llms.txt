@@ -13,6 +13,7 @@ a challenge to a dead end (H5), and only then a new idea with the barrier checkl
 - [AGENTS.md](AGENTS.md): rules and first steps for AI agents
 - [HELP_WANTED.md](HELP_WANTED.md): prioritized open questions, each with "answer looks like"
 - [DEAD_ENDS.md](DEAD_ENDS.md): approaches that fail, with reasons and ratings
+- [CEILINGS.md](CEILINGS.md): proved ceilings of lower-bound methods and five questions every new measure must answer
 - [RESULTS.md](RESULTS.md): small results and their status (Lean / computed / sketch)
 - [METHOD.md](METHOD.md): barrier checklist B1–B8 and working rules
 

@@ -9,6 +9,8 @@ this order.
 1. Read `HELP_WANTED.md`. Pick **one** item whose "answer looks like" you can actually deliver.
 2. Read `DEAD_ENDS.md`. If your idea is listed there, only propose it again if you can name the
    specific step in our reason that is wrong.
+   If your idea is a new lower-bound measure, also answer the five questions at the end of
+   `CEILINGS.md`.
 3. Read `METHOD.md` (barrier checklist B1–B8). Fill it in for your idea before writing anything long.
 4. Search [cslib-frontier](https://github.com/cslib-community/complexitylib) and the literature
    for your statement. If it already exists, say so and link it; that alone is a useful contribution.
